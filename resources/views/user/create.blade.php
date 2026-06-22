@@ -46,7 +46,7 @@
 
                 <div class="col-md-6">
                     <label for="role" class="form-label required">Role</label>
-                    <select class="form-select" name="role" required>
+                    <select class="form-select select2-default" name="role" required>
                         <option value="">Pilih Role</option>
                         <option value="Superadmin" @selected(old('role') == 'Superadmin')>
                             Superadmin
@@ -62,7 +62,7 @@
                 </div>
 
                 <div class="col-md-6">
-                    <label for="avatar" class="form-label">Avatar (MaaxSize 1Mb)</label>
+                    <label for="avatar" class="form-label">Avatar (MaxSize 1Mb)</label>
                     <input type="file" class="form-control @error('avatar') is-invalid @enderror" id="upload"
                         name="avatar">
                     @error('avatar')
