@@ -16,7 +16,7 @@ class UserController extends Controller
     {
         return view('user.index', [
             'title' => 'User',
-            'users' => User::latest()->get()
+            'users' => User::latest()->get(),
         ]);
     }
 
@@ -88,7 +88,7 @@ class UserController extends Controller
     {
         return view('user.show', [
             'title' => 'Detail User',
-            'user' => $user
+            'user' => $user,
         ]);
     }
 
@@ -99,7 +99,7 @@ class UserController extends Controller
     {
         return view('user.edit', [
             'title' => 'Edit User',
-            'user' => $user
+            'user' => $user,
         ]);
     }
 
